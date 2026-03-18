@@ -1,6 +1,15 @@
 ### Programming science and math ⚡
 
-![image](https://phoneky.co.uk/thumbs/screensavers/down/nature/fractaltre_qjlfu3zb.gif)
+![perfect_fractal_loop](https://github.com/user-attachments/assets/1d567962-3605-4a9d-ad70-bb50baab8b1a)
+
+
+
+
+
+
+
+
+
 
 
 <!--
